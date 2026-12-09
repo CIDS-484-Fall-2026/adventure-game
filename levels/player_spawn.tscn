@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c0heubc1tg71i"]
+
+[ext_resource type="Script" uid="uid://fodopi5rh1mx" path="res://levels/scripts/player_spawn.gd" id="1_2efx6"]
+[ext_resource type="Texture2D" uid="uid://mk7432c0ufwn" path="res://assets/game/characters/soldier/soldier/soldier_idle.png" id="1_j6jwq"]
+
+[node name="PlayerSpawn" type="Node2D" unique_id=887717380]
+script = ExtResource("1_2efx6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1307224029]
+modulate = Color(0.972549, 0.8352941, 0.101960786, 0.7411765)
+position = Vector2(0, -7)
+texture = ExtResource("1_j6jwq")
+hframes = 6

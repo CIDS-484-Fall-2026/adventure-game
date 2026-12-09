@@ -16,8 +16,8 @@ config/features=PackedStringArray("4.7", "Forward Plus")
 [autoload]
 
 LevelManager="*uid://dflr3f6gok7k2"
-PlayerManager="*uid://fv41xbkvnuh7"
 PlayerHud="*uid://chao8huhpkj7j"
+PlayerManager="*uid://fv41xbkvnuh7"
 
 [display]
 
