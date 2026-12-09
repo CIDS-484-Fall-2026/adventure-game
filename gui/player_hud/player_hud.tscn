@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://chao8huhpkj7j"]
+
+[ext_resource type="Script" uid="uid://dxkux0ncffkas" path="res://gui/player_hud/player_hud.gd" id="1_7q0kn"]
+[ext_resource type="Texture2D" uid="uid://cmjl1k87wxbot" path="res://gui/player_hud/gui-health.png" id="1_qr6o2"]
+[ext_resource type="PackedScene" uid="uid://deilfcmcqmot1" path="res://gui/player_hud/heart_gui.tscn" id="2_7q0kn"]
+
+[node name="PlayerHud" type="CanvasLayer" unique_id=2100908169]
+script = ExtResource("1_7q0kn")
+
+[node name="Control" type="Control" parent="." unique_id=1020600437]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Control" unique_id=1141932410]
+position = Vector2(396, 8)
+texture = ExtResource("1_qr6o2")
+region_enabled = true
+region_rect = Rect2(29, 0, 34, 8)
+
+[node name="HFlowContainer" type="HFlowContainer" parent="Control" unique_id=336019812]
+layout_mode = 0
+offset_left = 415.0
+offset_top = 4.0
+offset_right = 477.0
+offset_bottom = 13.0
+theme_override_constants/h_separation = 3
+
+[node name="Heart" parent="Control/HFlowContainer" unique_id=735818508 instance=ExtResource("2_7q0kn")]
+layout_mode = 2
+
+[node name="Heart2" parent="Control/HFlowContainer" unique_id=170797759 instance=ExtResource("2_7q0kn")]
+layout_mode = 2
+
+[node name="Heart3" parent="Control/HFlowContainer" unique_id=2018929135 instance=ExtResource("2_7q0kn")]
+layout_mode = 2
+
+[node name="Heart4" parent="Control/HFlowContainer" unique_id=355168736 instance=ExtResource("2_7q0kn")]
+layout_mode = 2
+
+[node name="Heart5" parent="Control/HFlowContainer" unique_id=1521768058 instance=ExtResource("2_7q0kn")]
+layout_mode = 2
+
+[node name="Heart6" parent="Control/HFlowContainer" unique_id=1692836250 instance=ExtResource("2_7q0kn")]
+layout_mode = 2
+
+[node name="Heart7" parent="Control/HFlowContainer" unique_id=1409966852 instance=ExtResource("2_7q0kn")]
+layout_mode = 2
+
+[node name="Heart8" parent="Control/HFlowContainer" unique_id=1088447496 instance=ExtResource("2_7q0kn")]
+layout_mode = 2
