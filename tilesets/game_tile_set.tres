@@ -1,13 +1,13 @@
 [gd_resource type="TileSet" format=3 uid="uid://cymcinkmc8fs3"]
 
-[ext_resource type="Texture2D" uid="uid://g163qjwkoegi" path="res://assets/game/tilesets/water.png" id="1_tjtrf"]
-[ext_resource type="Texture2D" uid="uid://bqp1tp0qpm2up" path="res://assets/game/tilesets/grass.png" id="2_tkbyn"]
-[ext_resource type="Texture2D" uid="uid://k7nqnp36mtcj" path="res://assets/game/tilesets/tilled_dirt_wide.png" id="3_v1amf"]
-[ext_resource type="Texture2D" uid="uid://3qm4qxq2q6eo" path="res://assets/game/objects/basic_grass_biom_things.png" id="4_7cqdy"]
-[ext_resource type="Texture2D" uid="uid://dhy11dkfiyhcv" path="res://assets/game/tilesets/hills.png" id="5_pudl8"]
+[ext_resource type="Texture2D" uid="uid://g163qjwkoegi" path="res://assets/tilesets/water.png" id="1_pudl8"]
+[ext_resource type="Texture2D" uid="uid://bqp1tp0qpm2up" path="res://assets/tilesets/grass.png" id="2_uk42g"]
+[ext_resource type="Texture2D" uid="uid://k7nqnp36mtcj" path="res://assets/tilesets/tilled_dirt_wide.png" id="3_yewih"]
+[ext_resource type="Texture2D" uid="uid://3qm4qxq2q6eo" path="res://items/sprites/basic_grass_biom_things.png" id="4_pudl8"]
+[ext_resource type="Texture2D" uid="uid://dhy11dkfiyhcv" path="res://assets/tilesets/hills.png" id="5_xa2g7"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tkbyn"]
-texture = ExtResource("1_tjtrf")
+texture = ExtResource("1_pudl8")
 0:0/animation_columns = 4
 0:0/animation_frame_0/duration = 0.2
 0:0/animation_frame_1/duration = 0.2
@@ -16,7 +16,7 @@ texture = ExtResource("1_tjtrf")
 0:0/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v1amf"]
-texture = ExtResource("2_tkbyn")
+texture = ExtResource("2_uk42g")
 0:0/0 = 0
 0:0/0/terrain_set = 0
 0:0/0/terrain = 0
@@ -258,9 +258,21 @@ texture = ExtResource("2_tkbyn")
 6:2/0/terrains_peering_bit/left_side = 0
 6:2/0/terrains_peering_bit/top_side = 0
 6:2/0/terrains_peering_bit/top_right_corner = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+5:6/0 = 0
+4:6/0 = 0
+3:6/0 = 0
+2:6/0 = 0
+1:6/0 = 0
+0:6/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7cqdy"]
-texture = ExtResource("3_v1amf")
+texture = ExtResource("3_yewih")
 0:0/0 = 0
 0:0/0/terrain_set = 0
 0:0/0/terrain = 1
@@ -475,7 +487,7 @@ texture = ExtResource("3_v1amf")
 2:3/0/terrains_peering_bit/left_side = 1
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pudl8"]
-texture = ExtResource("4_7cqdy")
+texture = ExtResource("4_pudl8")
 5:0/0 = 0
 6:0/0 = 0
 7:0/0 = 0
@@ -511,7 +523,7 @@ texture = ExtResource("4_7cqdy")
 1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uk42g"]
-texture = ExtResource("5_pudl8")
+texture = ExtResource("5_xa2g7")
 7:8/0 = 0
 7:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -2, 8, -2, 8, 8, -8, 8)
 6:8/0 = 0

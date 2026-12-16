@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dk0ib80fxqrr"]
 
 [ext_resource type="Script" uid="uid://cagjvr10vrsoj" path="res://player/scripts/player.gd" id="1_qd3e3"]
-[ext_resource type="Texture2D" uid="uid://bhudpohcn8kam" path="res://assets/game/characters/soldier/soldier/soldier.png" id="2_2ieo8"]
+[ext_resource type="Texture2D" uid="uid://bhudpohcn8kam" path="res://assets/characters/soldier/soldier/soldier.png" id="2_2ieo8"]
 [ext_resource type="Script" uid="uid://0mbstnw4cjp0" path="res://player/scripts/player_state_machine.gd" id="3_g1dw6"]
 [ext_resource type="Script" uid="uid://xie3hdgb7d2f" path="res://player/scripts/state_idle.gd" id="4_yw30f"]
 [ext_resource type="Script" uid="uid://bt0d5l2nmsfyi" path="res://player/scripts/state_walk.gd" id="5_qjkh3"]
@@ -33,6 +33,30 @@ atlas = ExtResource("2_2ieo8")
 region = Rect2(400, 200, 100, 100)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_hjies"]
+atlas = ExtResource("2_2ieo8")
+region = Rect2(500, 200, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ieo8"]
+atlas = ExtResource("2_2ieo8")
+region = Rect2(0, 200, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ebec5"]
+atlas = ExtResource("2_2ieo8")
+region = Rect2(100, 200, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yllr7"]
+atlas = ExtResource("2_2ieo8")
+region = Rect2(200, 200, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kb6p2"]
+atlas = ExtResource("2_2ieo8")
+region = Rect2(300, 200, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wodsf"]
+atlas = ExtResource("2_2ieo8")
+region = Rect2(400, 200, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_32hag"]
 atlas = ExtResource("2_2ieo8")
 region = Rect2(500, 200, 100, 100)
 
@@ -151,6 +175,29 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_2ieo8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ebec5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yllr7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kb6p2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wodsf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_32hag")
+}],
+"loop": 0,
+"name": &"attack2",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_mmwog")
 }, {
 "duration": 1.0,
@@ -236,9 +283,8 @@ animations = [{
 "speed": 10.0
 }]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_nfxet"]
-radius = 2.1917372
-height = 10.0
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o0b2k"]
+size = Vector2(3, 7)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ep8ix"]
 radius = 7.0
@@ -311,9 +357,9 @@ animation = &"idle"
 autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1691513096]
-position = Vector2(0, -2)
+position = Vector2(0.5, -1.5)
 rotation = 1.5707964
-shape = SubResource("CapsuleShape2D_nfxet")
+shape = SubResource("RectangleShape2D_o0b2k")
 
 [node name="StateMachine" type="Node" parent="." unique_id=1596186421]
 script = ExtResource("3_g1dw6")

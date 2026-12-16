@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c0heubc1tg71i"]
 
 [ext_resource type="Script" uid="uid://fodopi5rh1mx" path="res://levels/scripts/player_spawn.gd" id="1_2efx6"]
-[ext_resource type="Texture2D" uid="uid://mk7432c0ufwn" path="res://assets/game/characters/soldier/soldier/soldier_idle.png" id="1_j6jwq"]
+[ext_resource type="Texture2D" uid="uid://mk7432c0ufwn" path="res://assets/characters/soldier/soldier/soldier_idle.png" id="1_j6jwq"]
 
 [node name="PlayerSpawn" type="Node2D" unique_id=887717380]
 script = ExtResource("1_2efx6")

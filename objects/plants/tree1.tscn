@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://db7iux20iiwuc"]
 
-[ext_resource type="Texture2D" uid="uid://3qm4qxq2q6eo" path="res://assets/game/objects/basic_grass_biom_things.png" id="2_qd26k"]
+[ext_resource type="Texture2D" uid="uid://3qm4qxq2q6eo" path="res://items/sprites/basic_grass_biom_things.png" id="2_qd26k"]
 [ext_resource type="PackedScene" uid="uid://1andfxqlwvwm" path="res://genNodes/hitBox/HitBox.tscn" id="3_i28kp"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ep8ix"]
@@ -8,10 +8,10 @@ atlas = ExtResource("2_qd26k")
 region = Rect2(16, 0, 32, 32)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_31um8"]
-size = Vector2(10, 11)
+size = Vector2(6, 6)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nfrms"]
-size = Vector2(10, 13)
+size = Vector2(6, 6)
 
 [node name="Tree1" type="Node2D" unique_id=1683886155]
 
@@ -22,7 +22,7 @@ texture = SubResource("AtlasTexture_ep8ix")
 position = Vector2(0, -3)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=2075240554]
-position = Vector2(0, 13)
+position = Vector2(0, 15)
 shape = SubResource("RectangleShape2D_31um8")
 debug_color = Color(0.6073348, 0.3672126, 0.9949462, 0.41960785)
 
@@ -32,5 +32,5 @@ collision_layer = 272
 collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2068698456]
-position = Vector2(0, 11.5)
+position = Vector2(0, 15)
 shape = SubResource("RectangleShape2D_nfrms")

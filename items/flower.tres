@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cngo3kf3osome"]
+
+[ext_resource type="Script" uid="uid://bqn7bcrk5g8c3" path="res://items/scripts/resource_item_data.gd" id="1_1h67q"]
+[ext_resource type="Texture2D" uid="uid://3qm4qxq2q6eo" path="res://items/sprites/basic_grass_biom_things.png" id="2_vbqhv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vbqhv"]
+atlas = ExtResource("2_vbqhv")
+region = Rect2(81, 47, 16, 16)
+
+[resource]
+script = ExtResource("1_1h67q")
+name = "Flower"
+desc = "A local wild flower"
+texture = SubResource("AtlasTexture_vbqhv")
+metadata/_custom_type_script = "uid://bqn7bcrk5g8c3"

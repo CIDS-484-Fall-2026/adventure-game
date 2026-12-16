@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cnbj7hyi2w7rv"]
 
 [ext_resource type="Script" uid="uid://bpjnrdbeieda" path="res://objects/plants/plant.gd" id="1_dct2s"]
-[ext_resource type="Texture2D" uid="uid://3qm4qxq2q6eo" path="res://assets/game/objects/basic_grass_biom_things.png" id="2_816ke"]
+[ext_resource type="Texture2D" uid="uid://3qm4qxq2q6eo" path="res://items/sprites/basic_grass_biom_things.png" id="2_816ke"]
 [ext_resource type="PackedScene" uid="uid://1andfxqlwvwm" path="res://genNodes/hitBox/HitBox.tscn" id="3_jg6oh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dct2s"]

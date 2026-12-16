@@ -1,0 +1,145 @@
+[gd_scene format=3 uid="uid://qwgwd7s11fcx"]
+
+[ext_resource type="Script" uid="uid://dkqgsiecauqqt" path="res://gui/pause_menu/pause_menu.gd" id="1_rwe7i"]
+[ext_resource type="Texture2D" uid="uid://7502ov8vj1gx" path="res://gui/pause_menu/inventory/sprites/items.png" id="2_1wcnx"]
+[ext_resource type="Script" uid="uid://dnqgmfh64xdue" path="res://gui/pause_menu/inventory/scripts/inventory_ui.gd" id="3_ddhtv"]
+[ext_resource type="PackedScene" uid="uid://bcsf35t0wa36l" path="res://gui/pause_menu/inventory/inventory_slot.tscn" id="3_u4fh8"]
+[ext_resource type="Resource" uid="uid://cw4t3htq1rmwa" path="res://gui/pause_menu/inventory/player_inventory.tres" id="4_t7424"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ql61c"]
+atlas = ExtResource("2_1wcnx")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ep8ix"]
+texture = SubResource("AtlasTexture_ql61c")
+texture_margin_left = 14.0
+texture_margin_top = 14.0
+texture_margin_right = 14.0
+texture_margin_bottom = 14.0
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=861765153]
+process_mode = 3
+script = ExtResource("1_rwe7i")
+
+[node name="Control" type="Control" parent="." unique_id=1257161816]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=424043205]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.15294118, 0.15294118, 0.15294118, 0.6117647)
+
+[node name="PanelContainer" type="PanelContainer" parent="Control" unique_id=552032037]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -102.0
+offset_top = -68.0
+offset_right = 102.0
+offset_bottom = 28.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_ep8ix")
+
+[node name="GridContainer" type="GridContainer" parent="Control/PanelContainer" unique_id=487101862]
+layout_mode = 2
+columns = 5
+script = ExtResource("3_ddhtv")
+data = ExtResource("4_t7424")
+
+[node name="InventorySlot" parent="Control/PanelContainer/GridContainer" unique_id=1633825651 instance=ExtResource("3_u4fh8")]
+layout_mode = 2
+
+[node name="InventorySlot2" parent="Control/PanelContainer/GridContainer" unique_id=626270676 instance=ExtResource("3_u4fh8")]
+layout_mode = 2
+
+[node name="InventorySlot3" parent="Control/PanelContainer/GridContainer" unique_id=861446308 instance=ExtResource("3_u4fh8")]
+layout_mode = 2
+
+[node name="InventorySlot4" parent="Control/PanelContainer/GridContainer" unique_id=510623932 instance=ExtResource("3_u4fh8")]
+layout_mode = 2
+
+[node name="InventorySlot5" parent="Control/PanelContainer/GridContainer" unique_id=376063658 instance=ExtResource("3_u4fh8")]
+layout_mode = 2
+
+[node name="InventorySlot6" parent="Control/PanelContainer/GridContainer" unique_id=1491654054 instance=ExtResource("3_u4fh8")]
+layout_mode = 2
+
+[node name="InventorySlot7" parent="Control/PanelContainer/GridContainer" unique_id=810172456 instance=ExtResource("3_u4fh8")]
+layout_mode = 2
+
+[node name="InventorySlot8" parent="Control/PanelContainer/GridContainer" unique_id=1640056468 instance=ExtResource("3_u4fh8")]
+layout_mode = 2
+
+[node name="InventorySlot9" parent="Control/PanelContainer/GridContainer" unique_id=1164227371 instance=ExtResource("3_u4fh8")]
+layout_mode = 2
+
+[node name="InventorySlot10" parent="Control/PanelContainer/GridContainer" unique_id=1465520902 instance=ExtResource("3_u4fh8")]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=371516438]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -99.0
+offset_top = -73.0
+offset_right = -7.0
+offset_bottom = -7.0
+grow_horizontal = 0
+grow_vertical = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button_Save" type="Button" parent="Control/VBoxContainer" unique_id=1522037592]
+layout_mode = 2
+text = "Save"
+
+[node name="Button_Load" type="Button" parent="Control/VBoxContainer" unique_id=1811089942]
+layout_mode = 2
+text = "Load"
+
+[node name="Label" type="Label" parent="Control" unique_id=1647367978]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -53.0
+offset_top = 29.0
+offset_right = 53.0
+offset_bottom = 52.0
+grow_horizontal = 2
+text = "Game Paused"
+
+[node name="ItemDescription" type="Label" parent="Control" unique_id=856947878]
+custom_minimum_size = Vector2(1, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -64.0
+offset_top = 34.0
+offset_right = 64.0
+offset_bottom = 57.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 10
+text = "A local wild flower"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2

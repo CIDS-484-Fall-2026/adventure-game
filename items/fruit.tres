@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b0pfghyymijts"]
+
+[ext_resource type="Script" uid="uid://bqn7bcrk5g8c3" path="res://items/scripts/resource_item_data.gd" id="1_2a2rc"]
+[ext_resource type="Texture2D" uid="uid://3qm4qxq2q6eo" path="res://items/sprites/basic_grass_biom_things.png" id="2_ff8mh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jr4s7"]
+atlas = ExtResource("2_ff8mh")
+region = Rect2(32, 32, 16, 16)
+
+[resource]
+script = ExtResource("1_2a2rc")
+name = "Fruit"
+desc = "Eating this magical fruit can restore some health"
+texture = SubResource("AtlasTexture_jr4s7")
+metadata/_custom_type_script = "uid://bqn7bcrk5g8c3"

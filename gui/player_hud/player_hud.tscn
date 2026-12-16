@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://deilfcmcqmot1" path="res://gui/player_hud/heart_gui.tscn" id="2_7q0kn"]
 
 [node name="PlayerHud" type="CanvasLayer" unique_id=2100908169]
+layer = 2
 script = ExtResource("1_7q0kn")
 
 [node name="Control" type="Control" parent="." unique_id=1020600437]
@@ -14,6 +15,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="Control" unique_id=1141932410]
 position = Vector2(396, 8)
