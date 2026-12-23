@@ -9,13 +9,13 @@ func _ready():
 func UpdateDirection (new_direction : Vector2) -> void:
 	match new_direction:
 		Vector2.LEFT:
-			rotation_degrees = -130
+			rotation_degrees = -145
 		Vector2.RIGHT:
 			rotation_degrees = 0
 		Vector2.UP:
-			rotation_degrees = -60
+			rotation_degrees = -65
 		Vector2.DOWN:
-			rotation_degrees = 120
+			rotation_degrees =110
 		_:
 			rotation_degrees = 0
 	pass

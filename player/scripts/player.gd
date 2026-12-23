@@ -58,13 +58,13 @@ func updateAnimation(state : String) -> void:
 	animated_sprite_2d.play(state)
 	pass
 
-#func animDirection() -> String:
-	#if cardinal_direction == Vector2.DOWN:
-		#return "down"
-	#elif cardinal_direction == Vector2.UP:
-		#return "up"
-	#else:
-		#return "side"
+func animDirection() -> String:
+	if cardinal_direction == Vector2.DOWN:
+		return "down"
+	elif cardinal_direction == Vector2.UP:
+		return "up"
+	else:
+		return "side"
 
 func take_damage(hurt_box : Hurt_Box) -> void:
 	if invulnerable == true:

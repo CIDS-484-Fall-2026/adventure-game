@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bujdeq531m8rs"]
+
+[ext_resource type="Script" uid="uid://b4b1mv86qnj31" path="res://items/item_effect/item_effect.gd" id="1_3v4el"]
+[ext_resource type="Script" uid="uid://bqn7bcrk5g8c3" path="res://items/scripts/resource_item_data.gd" id="2_bcc7o"]
+[ext_resource type="Texture2D" uid="uid://3qm4qxq2q6eo" path="res://items/sprites/basic_grass_biom_things.png" id="3_gjki1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yugk2"]
+atlas = ExtResource("3_gjki1")
+region = Rect2(128, 16, 16, 16)
+
+[resource]
+script = ExtResource("2_bcc7o")
+name = "Rock"
+desc = "This really rocks!"
+texture = SubResource("AtlasTexture_yugk2")
+metadata/_custom_type_script = "uid://bqn7bcrk5g8c3"

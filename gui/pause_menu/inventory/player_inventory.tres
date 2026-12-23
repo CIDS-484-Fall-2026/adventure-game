@@ -2,22 +2,8 @@
 
 [ext_resource type="Script" uid="uid://tvupcc24hb4y" path="res://gui/pause_menu/inventory/scripts/inventory_data.gd" id="1_ly8v7"]
 [ext_resource type="Script" uid="uid://bhaiuan36r7wg" path="res://gui/pause_menu/inventory/scripts/slot_data.gd" id="2_mleg5"]
-[ext_resource type="Resource" uid="uid://cngo3kf3osome" path="res://items/flower.tres" id="3_1yi2q"]
-[ext_resource type="Resource" uid="uid://b0pfghyymijts" path="res://items/fruit.tres" id="3_mleg5"]
-
-[sub_resource type="Resource" id="Resource_1yi2q"]
-script = ExtResource("2_mleg5")
-item_data = ExtResource("3_1yi2q")
-quantity = 2
-metadata/_custom_type_script = "uid://bhaiuan36r7wg"
-
-[sub_resource type="Resource" id="Resource_ahdny"]
-script = ExtResource("2_mleg5")
-item_data = ExtResource("3_mleg5")
-quantity = 3
-metadata/_custom_type_script = "uid://bhaiuan36r7wg"
 
 [resource]
 script = ExtResource("1_ly8v7")
-slots = Array[ExtResource("2_mleg5")]([SubResource("Resource_1yi2q"), SubResource("Resource_ahdny"), null, null, null, null, null, null, null, null])
+slots = Array[ExtResource("2_mleg5")]([null, null, null, null, null, null, null, null, null, null])
 metadata/_custom_type_script = "uid://tvupcc24hb4y"

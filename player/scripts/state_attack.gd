@@ -44,8 +44,9 @@ func Process (_delta: float) -> State:
 func Physics (_delta: float) -> State:
 	return null
 
-# what happnes with input events in this state
+
 func handleInput (_delta: InputEvent) -> State:
+	
 	return null
 
 

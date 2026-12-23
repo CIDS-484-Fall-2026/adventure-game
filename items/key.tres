@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bxnssc4t8xmcq"]
+
+[ext_resource type="Script" uid="uid://b4b1mv86qnj31" path="res://items/item_effect/item_effect.gd" id="1_646gu"]
+[ext_resource type="Script" uid="uid://bqn7bcrk5g8c3" path="res://items/scripts/resource_item_data.gd" id="2_d1xeg"]
+[ext_resource type="Texture2D" uid="uid://cx06y31kf38hd" path="res://items/sprites/Key.png" id="3_d1xeg"]
+
+[resource]
+script = ExtResource("2_d1xeg")
+name = "Key"
+desc = "Who knows what it could open"
+texture = ExtResource("3_d1xeg")
+metadata/_custom_type_script = "uid://bqn7bcrk5g8c3"

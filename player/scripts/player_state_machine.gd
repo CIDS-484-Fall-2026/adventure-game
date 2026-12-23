@@ -6,7 +6,7 @@ var current_state: State
 
 
 func _ready():
-	process_mode =Node.PROCESS_MODE_DISABLED
+	process_mode = Node.PROCESS_MODE_DISABLED
 	pass
 
 func _process(delta):
@@ -31,7 +31,7 @@ func Initialize(_player: Player) -> void:
 	
 	if states.size() == 0:
 		return
-		
+	
 	states[0].player = _player
 	states[0].state_machine = self
 	

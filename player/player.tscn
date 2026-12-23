@@ -286,9 +286,6 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_o0b2k"]
 size = Vector2(3, 7)
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_ep8ix"]
-radius = 7.0
-
 [sub_resource type="CircleShape2D" id="CircleShape2D_ql61c"]
 radius = 4.0
 
@@ -344,6 +341,12 @@ _data = {
 &"default": SubResource("Animation_kb6p2")
 }
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_ep8ix"]
+radius = 7.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1hc35"]
+size = Vector2(8, 10)
+
 [node name="player" type="CharacterBody2D" unique_id=1015123962]
 collision_mask = 272
 motion_mode = 1
@@ -351,13 +354,13 @@ wall_min_slide_angle = 0.17453292
 script = ExtResource("1_qd3e3")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=28873578]
-position = Vector2(0, -7)
+position = Vector2(0, -6)
 sprite_frames = SubResource("SpriteFrames_ep8ix")
-animation = &"idle"
+animation = &"walk"
 autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1691513096]
-position = Vector2(0.5, -1.5)
+position = Vector2(2.1855694e-08, -0.5)
 rotation = 1.5707964
 shape = SubResource("RectangleShape2D_o0b2k")
 
@@ -379,19 +382,6 @@ script = ExtResource("7_2ieo8")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1506927510]
 script = ExtResource("7_hg6s5")
 
-[node name="Interactions" type="Node2D" parent="." unique_id=700553490]
-rotation = 2.0943952
-script = ExtResource("7_rgyib")
-
-[node name="HurtBox" parent="Interactions" unique_id=491201298 instance=ExtResource("7_boad6")]
-position = Vector2(10, -5)
-collision_mask = 256
-monitoring = false
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/HurtBox" unique_id=1877480928]
-shape = SubResource("CircleShape2D_ep8ix")
-debug_color = Color(0.8762099, 0.2365846, 0.62908685, 0.41960785)
-
 [node name="HitBox" parent="." unique_id=210522782 instance=ExtResource("10_8t03j")]
 collision_layer = 2
 
@@ -402,3 +392,26 @@ debug_color = Color(0.80304414, 0.4170441, 0.0909402, 0.41960785)
 
 [node name="Effects" type="AnimationPlayer" parent="." unique_id=808857138]
 libraries/ = SubResource("AnimationLibrary_wodsf")
+
+[node name="Interactions" type="Node2D" parent="." unique_id=1394143992]
+script = ExtResource("7_rgyib")
+
+[node name="HurtBox" parent="Interactions" unique_id=491201298 instance=ExtResource("7_boad6")]
+collision_mask = 256
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/HurtBox" unique_id=1877480928]
+position = Vector2(10, -4)
+shape = SubResource("CircleShape2D_ep8ix")
+debug_color = Color(0.8762099, 0.2365846, 0.62908685, 0.41960785)
+
+[node name="Area2D" type="Area2D" parent="Interactions" unique_id=249198026]
+rotation = 1.5707964
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/Area2D" unique_id=522892273]
+position = Vector2(-4.0000005, -10)
+shape = SubResource("RectangleShape2D_1hc35")
+debug_color = Color(0.12949151, 0.64462525, 0.15849239, 0.41960785)

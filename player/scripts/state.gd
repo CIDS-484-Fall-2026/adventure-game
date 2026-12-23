@@ -3,14 +3,14 @@ class_name State extends Node
 static var player: Player
 static var state_machine: PlayerStateMachine
 
-# what happens when the player enters this state
+
 func Enter() -> void:
 	pass
 
 func init() -> void:
 	pass
 
-# what happens when the player exits this state
+
 func Exit() -> void:
 	pass
 

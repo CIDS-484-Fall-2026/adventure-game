@@ -1,7 +1,13 @@
 [gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b0pfghyymijts"]
 
 [ext_resource type="Script" uid="uid://bqn7bcrk5g8c3" path="res://items/scripts/resource_item_data.gd" id="1_2a2rc"]
+[ext_resource type="Script" uid="uid://b4b1mv86qnj31" path="res://items/item_effect/item_effect.gd" id="1_ni8hl"]
 [ext_resource type="Texture2D" uid="uid://3qm4qxq2q6eo" path="res://items/sprites/basic_grass_biom_things.png" id="2_ff8mh"]
+[ext_resource type="Script" uid="uid://bqqg40sh4imt6" path="res://items/item_effect/item_effect_heal.gd" id="2_lapny"]
+
+[sub_resource type="Resource" id="Resource_06yq4"]
+script = ExtResource("2_lapny")
+metadata/_custom_type_script = "uid://bqqg40sh4imt6"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jr4s7"]
 atlas = ExtResource("2_ff8mh")
@@ -12,4 +18,5 @@ script = ExtResource("1_2a2rc")
 name = "Fruit"
 desc = "Eating this magical fruit can restore some health"
 texture = SubResource("AtlasTexture_jr4s7")
+effects = Array[ExtResource("1_ni8hl")]([SubResource("Resource_06yq4")])
 metadata/_custom_type_script = "uid://bqn7bcrk5g8c3"

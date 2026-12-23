@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cngo3kf3osome"]
 
 [ext_resource type="Script" uid="uid://bqn7bcrk5g8c3" path="res://items/scripts/resource_item_data.gd" id="1_1h67q"]
+[ext_resource type="Script" uid="uid://b4b1mv86qnj31" path="res://items/item_effect/item_effect.gd" id="1_jr4s7"]
 [ext_resource type="Texture2D" uid="uid://3qm4qxq2q6eo" path="res://items/sprites/basic_grass_biom_things.png" id="2_vbqhv"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vbqhv"]

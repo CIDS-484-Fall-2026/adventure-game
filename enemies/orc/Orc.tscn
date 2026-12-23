@@ -9,6 +9,9 @@
 [ext_resource type="Script" uid="uid://d1xwcrg5kj3oq" path="res://enemies/scripts/states/enemy_state_destroy.gd" id="6_l2bel"]
 [ext_resource type="Script" uid="uid://cn4xhclbanviq" path="res://enemies/scripts/states/enemy_state_hit.gd" id="6_vnihn"]
 [ext_resource type="PackedScene" uid="uid://1andfxqlwvwm" path="res://genNodes/hitBox/HitBox.tscn" id="7_p83xm"]
+[ext_resource type="Script" uid="uid://1ohh0uj6n7qh" path="res://enemies/scripts/drop_data.gd" id="7_qnpr5"]
+[ext_resource type="Resource" uid="uid://cngo3kf3osome" path="res://items/flower.tres" id="9_dfjok"]
+[ext_resource type="Resource" uid="uid://b0pfghyymijts" path="res://items/fruit.tres" id="9_dm5r5"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_eqb3q"]
 atlas = ExtResource("1_eqb3q")
@@ -238,7 +241,21 @@ animations = [{
 radius = 2.0
 height = 10.0
 
+[sub_resource type="Resource" id="Resource_qnpr5"]
+script = ExtResource("7_qnpr5")
+item = ExtResource("9_dm5r5")
+prob = 50.0
+metadata/_custom_type_script = "uid://1ohh0uj6n7qh"
+
+[sub_resource type="Resource" id="Resource_sx2q8"]
+script = ExtResource("7_qnpr5")
+item = ExtResource("9_dfjok")
+prob = 50.0
+max_amount = 2
+metadata/_custom_type_script = "uid://1ohh0uj6n7qh"
+
 [sub_resource type="CircleShape2D" id="CircleShape2D_1hc35"]
+radius = 12.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ep8ix"]
 radius = 7.0
@@ -272,9 +289,7 @@ next_state = NodePath("../Idle")
 
 [node name="Destroy" type="Node" parent="EnemyStateMachine" unique_id=1316786264]
 script = ExtResource("6_l2bel")
-anim_name = null
-knockback_speed = null
-dec_speed = null
+drops = Array[ExtResource("7_qnpr5")]([SubResource("Resource_qnpr5"), SubResource("Resource_sx2q8")])
 
 [node name="Hit" type="Node" parent="EnemyStateMachine" unique_id=1714558374 node_paths=PackedStringArray("next_state")]
 script = ExtResource("6_vnihn")
