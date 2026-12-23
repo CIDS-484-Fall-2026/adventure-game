@@ -51,7 +51,7 @@ Final presentation video:
 ### Credits for game assets ###
 Water, grass, dirt, and items from <a href="https://cupnooble.itch.io/sprout-lands-asset-pack"> Cup Nooble</a> <br>
 Player character and enemies from <a href="https://zerie.itch.io/tiny-rpg-character-asset-pack"> Zerie </a> <br>
-Treasure chest from <a href="https://michaelgames.itch.io/2d-action-adventure-rpg-assets">Michael Games</a> <br>
+Treasure chest and menu UI from <a href="https://michaelgames.itch.io/2d-action-adventure-rpg-assets">Michael Games</a> <br>
 
 
 
